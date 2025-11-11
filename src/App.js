@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, AreaChart, Area, BarChart, Bar } from 'recharts';
-import { Menu, X, Wallet, TrendingUp, BarChart2, Shield, Zap, Globe, ChevronDown, Users, Activity, Award, Lock, Clock, DollarSign, Smartphone, Cloud, Code, CheckCircle, ArrowRight, Star, Layers, RefreshCw, Bell, Download, Settings, Search, Filter, Eye, ExternalLink, Copy, Check } from 'lucide-react';
+import { XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, AreaChart, Area, BarChart, Bar } from 'recharts';
+import { Menu, X, Wallet, TrendingUp, BarChart2, Shield, Zap, Globe, ChevronDown, Users, Activity, Award, Lock, Clock, DollarSign, Smartphone, Cloud, CheckCircle, ArrowRight, Star, Layers, RefreshCw, Bell, Download, Settings, Search, Eye, ExternalLink, Copy, Check } from 'lucide-react';
 import './velin-wallet.css';
 import logo from './logo.png';
 
